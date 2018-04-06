@@ -6,10 +6,11 @@ Transfer the hosting from Justhost to Hostgator due to the speed of Justhost is 
 
 Company have exabytes server as well. Compared with Exabytes, Hostgator Singapore support is not local and outsource in India. Exabytes support will help customer direct resolve the case within several hours. Hostgator support normally send a instruction Menu. The good thing is the Hostgator SSL installation is quite easy to understand after tried. 
 
-The SSL installation for [Plus Size Shoes](https://plussingapore.com/) use 4 steps.
-1. Issue a RSA Key from website Cpanel. (Small Hosting cannot use SSL)
-2. Generate CSR Request in the Cpanel.
-3. Buy a SSL from SSL provider and fill in the CSR information.
-4. Get the certification and fill in the website to install.
+The SSL installation for [Plus Size Shoes](https://plussingapore.com/) use 3 steps.
+1. Generate CSR Request (Certificate Signing Requests ) in the Cpanel. The RSA key will be generate at the same time.
+2. Buy a SSL from SSL provider and fill in the CSR information.
+3. Get the certification and fill in the website to install.
+
+Attention: the small hosting cannot support the SSL.
 
 Will make a video for the SSL installation for Hostgator Singapore.
