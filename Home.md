@@ -12,7 +12,7 @@ The SSL installation for [Plus Size Shoes](https://plussingapore.com/) use 3 ste
 3. Get the certification and fill in the website to install.
 
 ## Attention: 
-the small hosting cannot support the SSL.
-SSL will need a dedicate IP
+* the small hosting cannot support the SSL.
+* SSL will need a dedicate IP
 
 Will make a video for the SSL installation for Hostgator Singapore.
